@@ -5,8 +5,8 @@ namespace Octopus.Tentacle.Contracts.Legacy
 {
     public static class MessageSerializerBuilderExtensionMethods
     {
-        const string LegacyNamespace = "Octopus.Shared.Contracts";
-        const string LegacyAssembly = "Octopus.Shared";
+        const string LegacyNamespace = "Squid.Core.Commands.Tentacle";
+        const string LegacyAssembly = "Squid.Core";
         public static MessageSerializerBuilder WithLegacyContractSupport(this MessageSerializerBuilder builder)
         {
             return builder.WithSerializerSettings(settings =>
